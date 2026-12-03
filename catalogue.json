@@ -1,0 +1,128 @@
+{
+  "name": "Dee’s Tasty Treats",
+  "tagline": "Treat your Tastebuds",
+  "whatsapp": "18768607489",
+  "areas": [
+    "Green Island",
+    "Lucea"
+  ],
+  "timeZone": "America/Jamaica",
+  "orderDays": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday"
+  ],
+  "deliveryDay": "Saturday",
+  "pricingStatus": "provisional",
+  "products": [
+    {
+      "id": "potato-pudding",
+      "name": "Potato Pudding",
+      "category": "Puddings",
+      "description": "Sweet potato pudding with a dense centre and a glossy baked top.",
+      "portion": "1 slice",
+      "priceJMD": 350,
+      "image": "assets/potato-pudding.webp",
+      "smallImage": "assets/potato-pudding-small.webp",
+      "alt": "Wedge of brown Jamaican sweet potato pudding showing its dense cut face",
+      "available": true
+    },
+    {
+      "id": "bread-pudding",
+      "name": "Bread Pudding",
+      "category": "Puddings",
+      "description": "A golden-topped square with soft pieces of baked bread.",
+      "portion": "1 slice",
+      "priceJMD": 300,
+      "image": "assets/bread-pudding.webp",
+      "smallImage": "assets/bread-pudding-small.webp",
+      "alt": "Thick square of bread pudding with distinct pieces of baked bread",
+      "available": true
+    },
+    {
+      "id": "banana-bread",
+      "name": "Banana Bread",
+      "category": "Breads",
+      "description": "A golden loaf with a soft, banana-flecked crumb.",
+      "portion": "1 slice",
+      "priceJMD": 300,
+      "image": "assets/banana-bread.webp",
+      "smallImage": "assets/banana-bread-small.webp",
+      "alt": "Plain golden banana loaf with one slice pulled forward",
+      "available": true
+    },
+    {
+      "id": "banana-nut-bread",
+      "name": "Banana Nut Bread",
+      "category": "Breads",
+      "description": "Soft banana bread dotted with chopped nuts.",
+      "portion": "1 slice",
+      "priceJMD": 350,
+      "image": "assets/banana-nut-bread.webp",
+      "smallImage": "assets/banana-nut-bread-small.webp",
+      "alt": "Banana loaf slice showing chopped nuts throughout the crumb",
+      "available": true
+    },
+    {
+      "id": "chocolate-chip-banana-cake",
+      "name": "Chocolate Chip Banana Cake",
+      "category": "Cakes",
+      "description": "Tender banana cake with chocolate chips through every slice.",
+      "portion": "1 slice",
+      "priceJMD": 400,
+      "image": "assets/chocolate-chip-banana-cake.webp",
+      "smallImage": "assets/chocolate-chip-banana-cake-small.webp",
+      "alt": "Slice of banana cake with chocolate chips visible on the cut face",
+      "available": true
+    },
+    {
+      "id": "jamaican-toto",
+      "name": "Jamaican Toto",
+      "category": "Cakes",
+      "description": "A square of coconut cake with a gently browned top.",
+      "portion": "1 piece",
+      "priceJMD": 300,
+      "image": "assets/jamaican-toto.webp",
+      "smallImage": "assets/jamaican-toto-small.webp",
+      "alt": "Golden square of Jamaican toto showing shredded coconut in the crumb",
+      "available": true
+    },
+    {
+      "id": "gizzada",
+      "name": "Gizzada",
+      "category": "Coconut treats",
+      "description": "Toasted coconut filling in a hand-pinched pastry shell.",
+      "portion": "1 tart",
+      "priceJMD": 250,
+      "image": "assets/gizzada.webp",
+      "smallImage": "assets/gizzada-small.webp",
+      "alt": "Open Jamaican gizzada tart with pinched pastry edges and toasted coconut",
+      "available": true
+    },
+    {
+      "id": "jamaican-grater-cake",
+      "name": "Jamaican Grater Cake",
+      "category": "Coconut treats",
+      "description": "A pink-and-white coconut sweet with a coarse grated texture.",
+      "portion": "1 piece",
+      "priceJMD": 200,
+      "image": "assets/jamaican-grater-cake.webp",
+      "smallImage": "assets/jamaican-grater-cake-small.webp",
+      "alt": "Pink-and-white layers of grated coconut candy with a cut edge",
+      "available": true
+    },
+    {
+      "id": "fruit-cake",
+      "name": "Fruit Cake",
+      "category": "Cakes",
+      "description": "A dark, dense Jamaican fruit cake with a rich cut face.",
+      "portion": "1 slice",
+      "priceJMD": 500,
+      "image": "assets/fruit-cake.webp",
+      "smallImage": "assets/fruit-cake-small.webp",
+      "alt": "Dark Jamaican fruit cake slice with fruit visible in the dense crumb",
+      "available": true
+    }
+  ]
+}
