@@ -8,5 +8,9 @@ Replace the large and small files in **assets/** or update the image and smallIm
 
 The business name, WhatsApp number (international digits only), service areas, orderDays, deliveryDay and timeZone live in catalogue.json. Keep the orderDays list in normal ordering sequence. The app checks the current weekday in Jamaica and keeps the menu available outside the order window.
 
-## Checkout and future payments
-Only product IDs and quantities are saved in local storage. Contact information and landmarks remain in memory until a refresh or a new order. The customer explicitly opens WhatsApp to send a prepared request, and delivery fees and payment arrangements require Dee’s confirmation. Payment collection is disabled by design. A future payment integration belongs in the checkout in app.js, after owner approval and receipt of her own verified merchant configuration. No bank account or merchant credentials are bundled here.
+## Checkout
+The allergy declaration is required. Customers can disclose an allergy for Dee to review or choose to keep it private. Local delivery requires an address. Knutsford Express requests require the preferred collection depot and leave availability, timing and fees for Dee to confirm.
+
+The optional bank transfer demonstration is configured under transferDemo in catalogue.json. Set enabled to false to hide it. The fictional account and sample reference demonstrate the flow only. Real payments require a separate owner-approved change to the details, wording and verification procedure.
+
+A customer can select, replace or remove a sample JPG, PNG, WebP or PDF of up to 10 MB. The browser keeps the file in memory. Opening Dee’s WhatsApp chat prepares only the text. The customer attaches the file in that chat, or uses the optional system share sheet on compatible devices and selects the recipient. No receipts, allergy information, names or addresses are uploaded to the website or written to browser storage. Only bag IDs and quantities persist after refresh.

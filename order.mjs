@@ -22,10 +22,13 @@ export function summary(shop, bag) {
 }
 export function orderText(shop, bag, fields, date=new Date()) {
   const {lines,total}=summary(shop,bag);
-  return [orderOpen(shop,date) ? 'Hi Dee! I’d like to request these treats for '+shop.deliveryDay+' delivery.' : 'Hi Dee! Could you let me know whether these treats are available for the next delivery?', '',
+  const courier=fields.method==='knutsford';
+  return [courier ? (orderOpen(shop,date)?'Hi Dee! I’d like to request these treats for collection via Knutsford Express.':'Hi Dee! Are these treats available for the next dispatch via Knutsford Express?') : orderOpen(shop,date) ? 'Hi Dee! I’d like to request these treats for '+shop.deliveryDay+' delivery.' : 'Hi Dee! Could you let me know whether these treats are available for the next delivery?', '',
     ...lines.map(p=>p.quantity+' × '+p.name+' at '+money(p.priceJMD)+' = '+money(p.total)), '',
-    subtotalLabel(shop)+': '+money(total),'Delivery fee: Please confirm','',
-    'Name: '+fields.name,'Contact: '+fields.phone,'Area: '+fields.area,'Address or landmark: '+fields.address,
+    subtotalLabel(shop)+': '+money(total),courier?'Courier fee and dispatch date: Please confirm':'Delivery fee: Please confirm','',
+    'Name: '+fields.name,'Contact: '+fields.phone,...(courier?['Delivery: Knutsford Express','Preferred collection depot: '+fields.depot]:['Area: '+fields.area,'Address or landmark: '+fields.address]),
+    'Food allergies: '+fields.allergy, ...(fields.allergy==='I have a food allergy'?['Allergy details: '+fields.allergyDetails,'Please confirm whether you can accommodate this allergy.']:[]),
+    ...(fields.payment==='demo'?['Payment demo only — no transfer made.','Sample reference: '+fields.reference,'I selected a sample receipt to share separately.']:[]),
     ...(fields.notes ? ['Notes: '+fields.notes] : []),'','Please confirm availability, the final total and how to pay. Thank you!'].join('\n');
 }
 export const whatsappLink = (shop,message) => 'https://wa.me/'+shop.whatsapp+'?text='+encodeURIComponent(message).replace(/'/g,'%27');

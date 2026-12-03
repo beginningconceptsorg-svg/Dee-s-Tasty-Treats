@@ -124,5 +124,11 @@
       "alt": "Dark Jamaican fruit cake slice with fruit visible in the dense crumb",
       "available": true
     }
-  ]
+  ],
+  "transferDemo": {
+    "enabled": true,
+    "bank": "Example Bakery Bank (fictional)",
+    "accountName": "Dee’s Tasty Treats Demo",
+    "account": "DEMO-ONLY-0000"
+  }
 }
